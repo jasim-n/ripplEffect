@@ -1,0 +1,48 @@
+/* index.css - basic layout */
+html, body, #root {
+  margin: 0;
+  height: 100%;
+  width: 100%;
+}
+
+.app-root {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  background: #071021;
+}
+
+/* R3F canvas (3D scene) */
+.r3f-canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+  z-index: 0;
+}
+
+/* Fluid overlay canvas */
+.fluid-overlay {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none; /* allows pointer to hit underlying UI if needed */
+  z-index: 2;
+}
+
+/* UI layer above everything (optional) */
+.ui-layer {
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  pointer-events: auto;
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-end;
+  padding: 20px;
+  color: white;
+  font-family: Inter, system-ui, Arial;
+}
